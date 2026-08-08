@@ -1,0 +1,360 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f9fafb;
+}
+
+/* Hero Banner */
+.image {
+    width: 100%;
+    background-image: url("https://cdn.pixabay.com/photo/2017/09/06/11/41/clean-2721104_1280.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 30vh;
+    flex-direction: column;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-title {
+    width: 70%;
+    color: white;
+    text-align: left;
+    margin-left: 150px;
+    margin-bottom: 20px;
+}
+
+.welcome-message {
+    width: 50%;
+    margin-left: 150px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* Layout */
+.container {
+    min-height: 100vh;
+    padding: 32px;
+}
+
+.content-wrapper {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+/* Headings */
+.main-title {
+    font-size: 2.25rem;
+    margin-bottom: 8px;
+    text-align: center;
+    color: #000000;
+    font-weight: 600;
+}
+
+.sub-title {
+    font-size: 1.5rem;
+    margin-top: 40px;
+    margin-bottom: 16px;
+    text-align: center;
+    color: #000000;
+    font-weight: 500;
+}
+
+/* Section */
+.section {
+    margin-bottom: 32px;
+}
+
+/* Buttons  */
+.custom-btn {
+    font-family: "Raleway", sans-serif;
+    color: rgb(255, 255, 255);
+    background-color: #3170DE;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border-color: transparent;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+.custom-btn:hover {
+    background-color: rgb(255, 60, 0);
+    color: white;
+    border-color: transparent;
+}
+
+.button-group-single {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+.submit-btn {
+    background: rgb(1, 0, 54);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    margin: 20px;
+}
+
+.submit-btn:hover {
+    background-color: rgb(255, 60, 0);
+}
+
+/* Edit / Save / Cancel / Delete buttons  */
+.btn-save {
+    background-color: #3170DE;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 18px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.85rem;
+    margin-right: 6px;
+}
+
+.btn-save:hover { background-color: #1a4faa; }
+
+.btn-cancel {
+    background-color: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 18px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.85rem;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-cancel:hover { background-color: #374151; color: white; }
+
+.btn-delete {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+
+.btn-delete:hover { background-color: #991b1b; }
+
+.edit-btn {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+}
+
+/* Services Table */
+.offering-container {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 2px;
+    overflow-x: auto;
+}
+
+.services-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    font-family: "Raleway", sans-serif;
+}
+
+.services-table thead tr {
+    border-bottom: 2px solid #e5e7eb;
+    background-color: #f9fafb;
+}
+
+.services-table th {
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.services-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.services-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.services-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.services-table td {
+    padding: 14px 16px;
+    color: #4b5563;
+    vertical-align: middle;
+}
+
+/* Inline edit row  */
+.edit-row { background-color: #f0f4ff; }
+.edit-row td { padding: 20px 16px !important; }
+
+.edit-inner-table { width: 100%; border-collapse: collapse; }
+.edit-inner-table td { padding: 5px 8px; vertical-align: middle; }
+
+.edit-label {
+    font-weight: 600;
+    color: #374151;
+    white-space: nowrap;
+    width: 130px;
+}
+
+.edit-row input[type="text"],
+.edit-row textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-family: "Raleway", sans-serif;
+    font-size: 0.9rem;
+    color: #374151;
+    background: white;
+    box-sizing: border-box;
+}
+
+.edit-row textarea {
+    min-height: 70px;
+    resize: vertical;
+}
+
+/* Feedback alerts */
+.alert-box {
+    padding: 12px 18px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 500;
+}
+
+.alert-success { background: #d1fae5; color: #065f46; border: 1px solid #6ee7b7; }
+
+/* Add Service toggle (details/summary)  */
+.add-service-details {
+    margin-top: 24px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.add-service-summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 24px;
+    background-color: #3170DE;
+    color: white;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.3s ease;
+}
+
+.add-service-summary::-webkit-details-marker { display: none; }
+
+.add-service-summary::before {
+    content: "+ ";
+    margin-right: 4px;
+    font-size: 1.1rem;
+}
+
+.add-service-details[open] .add-service-summary {
+    background-color: #1a4faa;
+    border-radius: 8px 8px 0 0;
+}
+
+.add-service-details[open] .add-service-summary::before {
+    content: "− ";
+}
+
+.add-service-summary:hover { background-color: rgb(255, 60, 0); }
+
+.add-form-panel {
+    padding: 28px 24px;
+    background-color: #f9fafb;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.add-form-panel .input-box {
+    width: 100%;
+    max-width: 480px;
+    height: 42px;
+    font-family: "Raleway", sans-serif;
+    padding-left: 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 15px;
+    background: white;
+    color: #374151;
+    box-sizing: border-box;
+}
+
+.add-form-panel .input-box:focus {
+    outline: none;
+    border-color: #3170DE;
+}
+
+/* Footer */
+.footer {
+    background-color: #1e293b;
+    color: #94a3b8;
+    text-align: center;
+    padding: 24px;
+    font-family: "Raleway", sans-serif;
+    font-size: 0.85rem;
+    margin-top: auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .welcome-title,
+    .welcome-message {
+        margin-left: 24px;
+        width: 90%;
+    }
+
+    .container {
+        padding: 24px 16px;
+    }
+}

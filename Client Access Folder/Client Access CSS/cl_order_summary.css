@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    font-weight: 400;
+    background-color: #f9fafb;
+}
+
+.image {
+    width: 100%;
+    background-image: url("https://cdn.pixabay.com/photo/2017/09/06/11/41/clean-2721104_1280.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 55vh;
+    flex-direction: column;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-title {
+    width: 70%;
+    color: white;
+    text-align: left;
+}
+
+.welcome-title, .welcome-message {
+    margin-left: 150px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.welcome-message {
+    width: 50%;
+}
+
+/* Order Summary */
+
+.container {
+    width: 40%;
+    background: #fff;
+    padding: 30px;
+    margin-top: 90px;
+    margin-bottom: 90px;
+    border-left: 4px solid #3170DE;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    border-radius: 2px;
+}
+
+.header-payment-method-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.payment-method-link {
+    font-size: 14px;
+    color: #3170DE;
+    text-decoration: underline;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+.subtext {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.section {
+    margin-top: 25px;
+}
+
+.order-box {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+.order-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.order-row:last-child {
+    border-bottom: none;
+}
+
+.label {
+    color: #777;
+}
+
+.value {
+    font-weight: bold;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.table th, .table td {
+    text-align: left;
+    padding: 10px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.table th {
+    background: #f3f3f3;
+    font-weight: 600;
+}
+
+.address {
+    margin-top: 10px;
+    line-height: 1.5;
+    color: #444;
+}
+
+.width-adjustment {
+    width: 220px;
+}
+
+/* Link/Button Styles */
+
+.client-feedback {
+    width: 25%;
+    font-size: 14px;
+    color: #3170DE;
+}
+
+.custom-btn {
+    background: #3170DE;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    margin: 20px;
+}
+
+.custom-btn:hover {
+    background-color: rgb(255, 60, 0);
+    cursor: pointer;
+    transition-duration: 0.3s;
+}
+
+.btn-center-margin {
+    display: flex;
+    justify-content: center;
+    margin-top: -20px;
+}
+
+.client-feedback {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    text-decoration: underline;
+}

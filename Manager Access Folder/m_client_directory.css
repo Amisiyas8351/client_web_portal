@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f9fafb;
+}
+
+/* ── Hero Banner ── */
+.image {
+    width: 100%;
+    background-image: url("https://cdn.pixabay.com/photo/2017/09/06/11/41/clean-2721104_1280.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 30vh;
+    flex-direction: column;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-title {
+    width: 70%;
+    color: white;
+    text-align: left;
+    margin-left: 150px;
+    margin-bottom: 20px;
+}
+
+.welcome-message {
+    width: 50%;
+    margin-left: 150px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* ── Layout ── */
+.container {
+    min-height: 100vh;
+    padding: 32px;
+    max-width: 100% !important;
+    width: 100% !important;
+}
+
+.content-wrapper {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+/* ── Headings ── */
+.sub-title {
+    font-size: 1.5rem;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #000000;
+    font-weight: 500;
+}
+
+/* ── Section ── */
+.section {
+    margin-bottom: 32px;
+}
+
+/* ── Buttons ── */
+.custom-btn {
+    font-family: "Raleway", sans-serif;
+    color: rgb(255, 255, 255);
+    background-color: #3170DE;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+.custom-btn:hover {
+    background-color: rgb(255, 60, 0);
+    color: white;
+}
+
+.button-group-single {
+    display: flex;
+    justify-content: center;
+    margin-top: 24px;
+    margin-bottom: 32px;
+}
+
+/* ── Table container ── */
+.offering-container {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 2px;
+    overflow-x: auto;
+}
+
+/* ── Table ── */
+.services-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    font-family: "Raleway", sans-serif;
+}
+
+.services-table thead tr {
+    border-bottom: 2px solid #e5e7eb;
+    background-color: #f9fafb;
+}
+
+.services-table th {
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.services-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.services-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.services-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.services-table td {
+    padding: 14px 16px;
+    color: #4b5563;
+    vertical-align: middle;
+}
+
+/* ── Search bar (unique to client directory) ── */
+.search-wrapper {
+    margin-bottom: 16px;
+}
+
+.search-input {
+    width: 100%;
+    max-width: 480px;
+    height: 42px;
+    font-family: "Raleway", sans-serif;
+    font-size: 0.95rem;
+    padding: 0 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #374151;
+    outline: none;
+    transition: border-color 0.15s;
+}
+
+.search-input:focus {
+    border-color: #3170DE;
+}
+
+/* ── No results message ── */
+.no-results {
+    text-align: center;
+    color: #6b7280;
+    font-style: italic;
+    margin-top: 16px;
+    font-size: 0.95rem;
+}
+
+/* ── Status badges (unique to client directory) ── */
+.status-active {
+    background-color: #b8e6c1;
+    color: #1a5c2a;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 6px;
+    display: inline-block;
+    font-size: 0.85rem;
+    font-family: "Raleway", sans-serif;
+}
+
+.status-inactive {
+    background-color: #d0d0d0;
+    color: #333;
+    font-weight: 700;
+    padding: 5px 10px;
+    border-radius: 6px;
+    display: inline-block;
+    font-size: 0.85rem;
+    font-family: "Raleway", sans-serif;
+}
+
+/* ── Footer ── */
+.footer {
+    background-color: #1e293b;
+    color: #94a3b8;
+    text-align: center;
+    padding: 24px;
+    font-family: "Raleway", sans-serif;
+    font-size: 0.85rem;
+    margin-top: auto;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+    .welcome-title,
+    .welcome-message {
+        margin-left: 24px;
+        width: 90%;
+    }
+
+    .container {
+        padding: 24px 16px;
+    }
+
+    .search-input {
+        max-width: 100%;
+    }
+} 

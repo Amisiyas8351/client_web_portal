@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f9fafb;
+}
+
+
+/* Hero Banner */
+.image {
+    width: 100%;
+    background-image: url("https://cdn.pixabay.com/photo/2017/09/06/11/41/clean-2721104_1280.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 0;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 30vh;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-title {
+    margin-left: 150px;
+    color: white;
+    margin-bottom: 20px;
+    width: 70%;
+}
+
+.welcome-message {
+    margin-left: 150px;
+    color: white;
+    width: 50%;
+    margin-bottom: 0;
+}
+
+/* ── Container ── */
+.container {
+    padding: 32px;
+    flex: 1;
+}
+
+.content-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.section {
+    margin-bottom: 40px;
+}
+
+.section-title-centered {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #000;
+}
+/* Buttons */
+.custom-btn {
+    font-family: "Raleway", sans-serif;
+    color: rgb(255, 255, 255);
+    background-color: #3170DE;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border-color: transparent;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+    font-size: 1rem;
+    white-space: nowrap;
+}
+
+.custom-btn:hover {
+    background-color:rgb(255, 60, 0);
+    color: white;
+    border-color: transparent;
+}
+
+.button-group-single {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}
+/* ── Table ── */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.requests-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.requests-table thead {
+    background-color: #3170DE;
+    color: #ffffff;
+}
+
+.requests-table thead th {
+    padding: 14px 16px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.requests-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.requests-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.requests-table tbody tr:hover {
+    background-color: #f3f6fd;
+}
+
+.requests-table td {
+    padding: 14px 16px;
+    color: #374151;
+    vertical-align: middle;
+}
+
+/* ── Dropdowns ── */
+.table-select {
+    font-family: "Raleway", sans-serif;
+    font-size: 0.875rem;
+    padding: 6px 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background-color: #f9fafb;
+    color: #374151;
+    cursor: pointer;
+    width: 100%;
+    min-width: 130px;
+}
+
+.table-select:focus {
+    outline: none;
+    border-color: #3170DE;
+}
+ 
+
+
+
+/* Section spacing */
+.section {
+    margin-bottom: 40px;
+}
+
+/* Assign button inside the pending table */
+.btn-assign {
+    background-color: #2563b0;
+    color: #fff;
+    border: none;
+    padding: 5px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Raleway', sans-serif;
+    font-size: 0.85rem;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.btn-assign:hover {
+    background-color: #1a4a8a;
+}
+
+/* Empty-state row */
+.empty-row td {
+    color: #888;
+    font-style: italic;
+    text-align: center;
+    padding: 16px 0;
+}
+/* ── Notes button ──────────────────────────────────────────── */
+.btn-notes {
+    background-color: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.85rem;
+}
+.btn-notes:hover { background-color: #374151; }
+
+/* ── Notes Modal overlay ───────────────────────────────────── */
+.notes-modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+.notes-modal-overlay.open { display: flex; }
+
+/* ── Notes Modal box ───────────────────────────────────────── */
+.notes-modal-box {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 32px;
+    width: 100%;
+    max-width: 520px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+    font-family: "Raleway", sans-serif;
+}
+
+.notes-modal-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #000;
+}
+
+.notes-modal-client {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+.notes-section-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.notes-client-text {
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-size: 0.875rem;
+    color: #374151;
+    margin-bottom: 18px;
+    min-height: 60px;
+}
+
+.notes-modal-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+/* ── Close Modal button ────────────────────────────────────── */
+.btn-close-modal {
+    background-color: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 22px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+.btn-close-modal:hover { background-color: #374151; }

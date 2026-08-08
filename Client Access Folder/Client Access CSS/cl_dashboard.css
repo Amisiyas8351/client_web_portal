@@ -1,0 +1,596 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    font-weight: 400;
+    background-color: #f9fafb;
+}
+
+.image {
+    width: 100%;
+    background-image: url("https://cdn.pixabay.com/photo/2017/09/06/11/41/clean-2721104_1280.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 55vh;
+    flex-direction: column;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-title {
+    width: 70%;
+    color: white;
+    text-align: left;
+}
+
+.welcome-title, .welcome-message {
+    margin-left: 150px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.welcome-message {
+    width: 20%;
+}
+
+
+.container {
+    min-height: 110vh;
+    padding: 32px;
+}
+
+.content-wrapper {
+    width: 896px;
+    margin: 0 auto;
+    margin-top: 90px;
+}
+
+.main-title {
+    font-size: 2.25rem;
+    margin-bottom: 32px;
+    text-align: center;
+    color: #000000;
+    font-weight: 500;
+}
+
+/* Buttons */
+.button-group {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 32px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.button-group-single {
+    display: flex;
+    justify-content: center;
+}
+
+
+.custom-btn {
+    background: #3170DE;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    margin: 20px;
+}
+
+.custom-btn:hover {
+    background-color: rgb(255, 60, 0);
+    color: white;
+    border-color: transparent;
+}
+
+.custom-btn-view-docs {
+    background: #3170DE;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 14px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    margin: 20px;
+}
+
+.custom-btn-view-docs:hover {
+    background-color: rgb(255, 60, 0);
+    color: white;
+    border-color: transparent;
+}
+
+.cancel-btn {
+    background: rgb(255, 60, 0);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1 rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    margin-right: 20px;
+    padding: 7px 14px;
+}
+
+.cancel-btn:hover {
+    background-color: darkred;
+    color: white;
+    border-color: transparent;
+}
+
+/* Sections */
+.section {
+    margin-bottom: 80px;
+}
+
+.section-header-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    cursor: pointer;
+}
+
+
+/* Titles */
+
+.section-title-centered {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+    text-align: center;
+    color: #000000;
+    font-weight: 600;
+}
+
+.consultations-container {
+    background-color: white;
+    padding: 24px;
+    border: 1px solid #e5e7eb;
+    border-radius: 2px;
+    margin-bottom: 16px;
+}
+
+
+/* Subsections */
+.subsection {
+    margin-bottom: 24px;
+}
+
+.subsection-title {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+    text-align: center;
+    color: #000000;
+}
+
+/* Consultations */
+.appointments-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.appointment-item {
+    padding: 16px;
+    background-color: #f9fafb;
+    border: 1px solid #e5e7eb;
+}
+
+.appointment-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.appointment-service {
+    font-weight: 400;
+    color: #000000;
+}
+
+.appointment-details, .appointment-location {
+    color: #4b5563;
+    font-size: 0.875rem;
+    margin-top: 4px;
+}
+
+.client-notes, .manager-notes {
+    color: #4b5563;
+    font-size: 0.875rem;
+    margin-top: 4px;
+    background-color: white;
+    width: 85%;
+    border: #D2D2D2 1px solid;
+    border-radius: 2px;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+    padding-left: 5px;
+}
+
+.employee-notes {
+    color: #4b5563;
+    font-size: 0.875rem;
+    margin: 0;
+    background-color: white;
+    width: 100%;
+    max-width: none;
+    border: #D2D2D2 1px solid;
+    border-radius: 2px;
+    box-sizing: border-box;
+    overflow-wrap: anywhere;
+    padding-left: 5px;
+}
+
+.placeholder-text {
+    color: #6b7280;
+    font-style: italic;
+    text-align: center;
+}
+
+.no-consultations {
+    font-weight: 400;
+    color: #000000;
+    margin-top: 15px;
+}
+
+/* Notes & Close button */
+.btn-notes {
+    background-color: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.15s;
+}
+
+.btn-close-modal {
+    background-color: #6b7280;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 7px 14px;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn-notes:hover {
+    background-color: #374151;
+}
+
+/*  Notes Modal overlay */
+.notes-modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+}
+.notes-modal-overlay.open {
+    display: flex; 
+}
+
+/* Notes Modal box */
+.notes-modal-box {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 32px;
+    width: 100%;
+    max-width: 520px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.18);
+    font-family: "Raleway", sans-serif;
+}
+
+.notes-modal-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #000;
+}
+
+.notes-section-label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.notes-client-text {
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-size: 0.875rem;
+    color: #374151;
+    margin-bottom: 18px;
+    min-height: 60px;
+}
+
+/* Active Services */
+/* Table Styles */
+.no-active-services {
+    color: #374151;
+    margin-top: 15px;
+}
+
+.dropdown-form {
+    margin-bottom: 20px;
+}
+
+.table-container {
+    background-color: white;
+    box-shadow: 0px 0px 6px 0px rgba(0, 0, 0, 0.2);
+    border-left: 4px solid #3170DE;
+    border-radius: 2px;
+    overflow-x: auto;
+}
+
+.progress-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Raleway", sans-serif;
+    font-weight: 400;
+}
+
+.progress-table thead {
+    background-color: #f9fafb;
+}
+
+.progress-table th {
+    padding: 16px;
+    text-align: left;
+    font-weight: 600;
+    color: #000000;
+    border-bottom: 2px solid #e5e7eb;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.progress-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+    transition: background-color 0.2s;
+}
+
+.progress-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.progress-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.progress-table td {
+    padding: 16px;
+    color: #374151;
+    font-size: 1rem;
+}
+
+.service-type {
+    font-weight: 600;
+    color: #000000;
+}
+
+/* Status Badge Styles */
+.status-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 2px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.status-in-progress {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.status-waiting-for-documents {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.status-completed {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.action-required {
+    color: #4b5563;
+    text-align: left;
+}
+
+.document-cell {
+    text-align: center;
+}
+
+.success-message-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* Current Service Button Styles */
+.upload-files-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.upload-files-form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.payment-btn-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.upload-btn {
+    background: #ff781f;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    margin: 20px;
+}
+
+.upload-btn:hover {
+    background-color: rgb(255, 60, 0);
+    color: white;
+    border-color: transparent;
+}
+
+.service-action-btn {
+    background: rgb(1, 0, 54);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    height: 100%;
+}
+
+.service-action-btn:hover {
+    background-color: rgb(255, 60, 0);
+    color: white;
+    border-color: transparent;
+}
+
+.file-input-control {
+    width: 260px;
+}
+
+.helper-text {
+    font-size: 0.875rem;
+    color: #6b7280;
+    font-style: italic;
+    text-align: left;
+}
+
+
+/* History */
+.history-container {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 2px;
+}
+
+.history-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.history-item {
+    padding: 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.history-item:last-child {
+    border-bottom: none;
+}
+
+.history-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.history-details {
+    flex: 1;
+    min-width: 200px;
+}
+
+.no-completed-service {
+    margin-top: 30px;
+    color: #374151;
+    padding-left: 20px;
+}
+
+.history-service {
+    margin-top: 30px;
+    color: #000000;
+}
+
+.history-info {
+    color: #4b5563;
+    font-size: 0.875rem;
+    margin-top: 15px;
+}
+
+.info-label {
+    font-weight: 400;
+}
+
+.consultations-container, .history-container {
+    box-shadow: 0px 0px 6px 0px rgba(0,0,0,0.2);
+    border-left: 4px solid #3170DE;
+    border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 24px 16px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .custom-btn {
+        width: 100%;
+    }
+
+    .history-content {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

@@ -1,0 +1,31 @@
+.header-img {
+	width: 40%;
+}
+
+.myTable, .myTable tr, .myTable th, .myTable td {
+	border: 1px solid black;
+}
+
+.myTable th, .myTable td {
+	padding: 5px;
+}
+
+.myTable th {
+	text-align: center;
+}
+
+.mynav {
+	background-color: #00490b !important;
+}
+
+.mynav a {
+	color: #FFF !important;
+}
+
+.mynav a:hover {
+	color: #5bff74 !important;
+}
+
+body {
+	background-color: #d6ffdc;
+}

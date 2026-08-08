@@ -1,0 +1,271 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f9fafb;
+}
+
+.image {
+    width: 100%;
+    background-image: url("https://cdn.pixabay.com/photo/2017/09/06/11/41/clean-2721104_1280.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 0;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    height: 30vh;
+    flex-direction: column;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+
+.welcome-title {
+    width: 70%;
+    color: white;
+    text-align: left;
+}
+
+.welcome-title, .welcome-message {
+    margin-left: 150px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.welcome-message {
+    width: 50%;
+}
+
+
+/* Buttons */
+.custom-btn {
+    font-family: "Raleway", sans-serif;
+    color: rgb(255, 255, 255);
+    background-color: #3170DE;
+    padding: 12px 24px;
+    border-radius: 8px;
+    border-color: transparent;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 600;
+    font-size: 1rem;
+    white-space: nowrap;
+    margin: 20px;
+}
+
+.custom-btn:hover {
+    background-color:rgb(255, 60, 0);
+    color: white;
+    border-color: transparent;
+}
+
+.button-group-single {
+    display: flex;
+    justify-content: center;
+    margin-top: 8px;
+}
+
+/* Table */
+.perform-container {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 2px;
+    overflow-x: auto;
+}
+
+.perform-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+    font-family: "Raleway", sans-serif;
+}
+
+.perform-table thead tr {
+    border-bottom: 2px solid #e5e7eb;
+    background-color: #f9fafb;
+}
+
+.perform-table th {
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 600;
+    color: #000000;
+    white-space: nowrap;
+}
+
+.perform-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.perform-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.perform-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.perform-table td {
+    padding: 14px 16px;
+    color: #4b5563;
+    vertical-align: middle;
+}
+/* View button */
+.view-btn {
+    padding: 8px 16px;
+    font-size: 0.85rem;
+}
+
+.report-card {
+    margin-top: 10px;
+    border: 1px solid #e5e7eb;
+    border-radius: 2px;
+    background-color: white;
+}
+
+.report-card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 12px;
+    font-family: "Raleway", sans-serif;
+}
+
+.report-card-text {
+    font-size: 0.95rem;
+    color: #4b5563;
+    margin-bottom: 10px;
+    font-family: "Raleway", sans-serif;
+}
+
+.sub-title {
+    font-size: 1.5rem;
+    margin-top: 40px;
+    margin-bottom: 16px;
+    text-align: left;
+    color: #000000;
+    font-weight: 500;
+}
+
+.main-title {
+    font-size: 2.25rem;
+    margin-bottom: 8px;
+    text-align: center;
+    color: #000000;
+    font-weight: 600;
+}
+
+.content-wrapper {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.section {
+    margin-bottom: 32px;
+}
+
+.metric-details {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.metric-details:last-child {
+    border-bottom: none;
+}
+
+.metric-summary {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 2fr 1fr 120px;
+    align-items: center;
+    padding: 14px 16px;
+    cursor: pointer;
+    background-color: white;
+}
+
+.metric-summary::-webkit-details-marker {
+    display: none;
+}
+
+.metric-summary:hover {
+    background-color: #f9fafb;
+}
+
+.summary-col {
+    color: #4b5563;
+    font-size: 0.9rem;
+    font-family: "Raleway", sans-serif;
+}
+
+.metric-name {
+    font-weight: 500;
+    color: #000000;
+}
+
+.metric-updated {
+    color: #4b5563;
+}
+
+.metric-action {
+    text-align: center;
+}
+
+.toggle-btn {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    border: 1px solid #d1d5db;
+    margin-left: 12px;
+}
+
+.minusIcon {
+    display: none;
+}
+
+details[open] .plusIcon {
+    display: none;
+}
+
+details[open] .minusIcon {
+    display: block;
+}
+
+.metric-dropdown-content {
+    padding: 0 16px 16px 16px;
+    background-color: white;
+}
+
+.report-card {
+    margin-top: 0;
+    border: 1px solid #e5e7eb;
+    border-radius: 2px;
+    background-color: #f9fafb;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .metric-summary {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .metric-action {
+        text-align: left;
+    }
+}
+
+/* ── Chart box padding ── */
+.chart-box {
+    padding: 20px;
+} 

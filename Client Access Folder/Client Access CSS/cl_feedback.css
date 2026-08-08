@@ -1,0 +1,119 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    font-weight: 400;
+    background-color: #f9fafb;
+}
+
+.image {
+    width: 100%;
+    background-image: url("https://cdn.pixabay.com/photo/2017/09/06/11/41/clean-2721104_1280.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 55vh;
+    flex-direction: column;
+    box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.welcome-title {
+    width: 70%;
+    color: white;
+    text-align: left;
+}
+
+.welcome-title, .welcome-message {
+    margin-left: 150px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.welcome-message {
+    width: 50%;
+}
+
+/* Form Styles */
+.form-title {
+    margin-top: 40px;
+}
+
+.form-container {
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.rating-description {
+    margin-bottom: 40px;
+    width: 20%;
+    text-align: left;
+}
+
+.appointment-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    border-radius: 2px;
+    border-top: 4px solid #3170DE;
+    padding-left: 5px;
+    padding: 10px;
+    background-color: rgb(235, 235, 235);
+}
+
+.rating {
+    margin-left: 10px;
+}
+
+.question-text {
+    font-weight: bold;
+    color: rgb(58, 58, 58);
+}
+
+/* for dashboard button */
+
+.custom-btn {
+    background: #3170DE;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 0.7rem 1rem;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+    margin: 20px;
+}
+
+.custom-btn:hover {
+    background-color: rgb(255, 60, 0);
+    color: white;
+    border-color: transparent;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .form-container {
+        padding: 24px 16px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .custom-btn {
+        width: 100%;
+    }
+}
